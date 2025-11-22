@@ -1,0 +1,49 @@
+body{
+    background-color: cyan;
+    place-items: center;
+    display: block;
+    height: 100%;
+}
+.ty{
+    display: flex;
+    flex-direction: column;
+    
+}
+.btn{
+    width: 5rem;
+    margin: 1.2rem;
+    border: 1px solid hotpink;
+    border-radius: 3px;
+    background-color: blue;
+    color: white;
+}
+.btn:hover{
+    background-color: rgb(49, 65, 112);
+}
+.task{
+    border: 1px solid royalblue;
+    border-radius: 3px;
+    box-shadow: blue  1px 2px;
+    height: 2rem;
+    width: 100%;
+    overflow: hidden;
+}
+.task:focus{
+    background-color: rgb(143, 220, 20);
+}
+.dis{
+    background-color: tan;
+    border: 1px solid orangered;
+    border-radius: 3px;
+    height: 100%;
+    width: 100%;
+    margin-bottom: 50px;
+}
+.xbtn{
+    background-color: brown;
+    color: black;
+    border: 1px solid darkslategray;
+    border-radius: 3px;
+
+
+}
